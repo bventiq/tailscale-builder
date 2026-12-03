@@ -1,14 +1,14 @@
 {
-  "tailscale_version": "1.104.7",
-  "built_at": "2026-11-12T23:19:09Z",
+  "tailscale_version": "1.106.3",
+  "built_at": "2026-12-03T06:29:47Z",
   "arches": {
     "aarch64_generic": {
-      "file": "tailscale-1.104.7-r1.apk",
-      "sha256": "a5459a66c14528e0735d1a51440f049325712f4150ea6aa1783f241b4e548417"
+      "file": "tailscale-1.106.3-r1.apk",
+      "sha256": "2485fc468e460fdf0bee66fe5377326f4f1d14e159402506e39f718fbd57dd8e"
     },
     "x86_64": {
-      "file": "tailscale-1.104.7-r1.apk",
-      "sha256": "aa08b75f1028d31c48226d33f0bef24b3b4cba7ce1941a9c68bfafdebd3a8cbc"
+      "file": "tailscale-1.106.3-r1.apk",
+      "sha256": "3d39e4e3717eed2083c1e2513f241f68a42de288656b7f773696a05ad44fe242"
     }
   }
 }
